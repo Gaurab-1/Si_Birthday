@@ -1,0 +1,313 @@
+/* ==========================================================================
+   Responsive design — phones (320–430), tablets (768–1024),
+   laptops/desktops (1366–1920), landscape & safe areas
+   ========================================================================== */
+
+/* --- Small Android phones (320px – 380px) ------------------------------- */
+@media (max-width: 380px) {
+  .stage-shell {
+    padding:
+      calc(58px + env(safe-area-inset-top))
+      12px
+      calc(100px + env(safe-area-inset-bottom))
+      12px;
+  }
+
+  .display-title {
+    font-size: clamp(1.72rem, 7.8vw, 2.1rem);
+  }
+
+  .display-title--compact {
+    font-size: clamp(1.55rem, 7vw, 1.9rem);
+  }
+
+  .script-accent {
+    white-space: normal;
+    font-size: 1.12em;
+  }
+
+  .heart-lock {
+    width: 104px;
+  }
+
+  .btn,
+  .btn-large {
+    padding-inline: 16px;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+  }
+
+  .btn-yes {
+    font-size: 0.75rem;
+    padding-inline: 14px;
+  }
+
+  .bouquet-scene {
+    width: min(86vw, 260px);
+  }
+
+  .yes-no-row {
+    gap: 10px;
+    min-height: 74px;
+  }
+
+  .no-anchor {
+    width: 88px;
+    height: 44px;
+  }
+
+  .card-3d {
+    height: 360px;
+  }
+
+  .birthday-card-wrap.is-flipped .card-3d {
+    height: min(72svh, 540px);
+  }
+
+  .card-face {
+    border-radius: 18px;
+  }
+
+  .card-inner-border {
+    inset: 8px;
+    border-radius: 12px;
+  }
+
+  .card-letter {
+    padding: 26px 18px 20px;
+  }
+
+  .letter-body p,
+  .proposal-letter p {
+    font-size: 1.02rem;
+    line-height: 1.72;
+  }
+
+  .cake-svg {
+    width: 155px;
+  }
+
+  .gallery-caption,
+  .gallery-quote {
+    font-size: 1.02rem;
+  }
+
+  .reel-card--standard { width: 148px; }
+  .reel-card--tall { width: 132px; }
+  .reel-card--wide { width: 190px; }
+
+  .audio-dock {
+    right: calc(8px + env(safe-area-inset-right));
+    bottom: calc(10px + env(safe-area-inset-bottom));
+  }
+
+  .audio-chip {
+    padding: 6px 8px;
+    font-size: 0.68rem;
+    gap: 4px;
+  }
+
+  .audio-chip__state {
+    display: none;
+  }
+
+  .audio-status-dot {
+    margin: 0 2px;
+  }
+}
+
+/* --- Modern phones (381px – 480px: 390, 430) ---------------------------- */
+@media (min-width: 381px) and (max-width: 480px) {
+  .stage-shell {
+    padding:
+      calc(60px + env(safe-area-inset-top))
+      16px
+      calc(104px + env(safe-area-inset-bottom))
+      16px;
+  }
+
+  .display-title {
+    font-size: clamp(1.95rem, 7.5vw, 2.5rem);
+  }
+
+  .display-title--compact {
+    font-size: clamp(1.75rem, 6.8vw, 2.2rem);
+  }
+
+  .bouquet-scene {
+    width: min(82vw, 310px);
+  }
+
+  .card-3d {
+    height: min(54svh, 430px);
+  }
+
+  .birthday-card-wrap.is-flipped .card-3d {
+    height: min(70svh, 580px);
+  }
+
+  .card-letter {
+    padding: 28px 22px 22px;
+  }
+
+  .letter-body p,
+  .proposal-letter p {
+    font-size: 1.05rem;
+    line-height: 1.76;
+  }
+
+  .proposal-actions {
+    flex-direction: column;
+  }
+
+  .btn-always,
+  .btn-think {
+    width: 100%;
+    max-width: none;
+  }
+
+  .audio-chip__state {
+    display: none;
+  }
+}
+
+/* --- Tablets (481px – 1024px: 768, 1024) -------------------------------- */
+@media (min-width: 481px) and (max-width: 1024px) {
+  .stage-shell {
+    padding:
+      calc(72px + env(safe-area-inset-top))
+      32px
+      calc(112px + env(safe-area-inset-bottom))
+      32px;
+  }
+
+  .bouquet-scene {
+    width: min(70vw, 360px);
+  }
+
+  .card-3d {
+    height: min(56svh, 470px);
+  }
+
+  .birthday-card-wrap.is-flipped .card-3d {
+    height: min(72svh, 620px);
+  }
+
+  .reel-card--standard { width: 200px; }
+  .reel-card--tall { width: 175px; }
+  .reel-card--wide { width: 260px; }
+}
+
+/* --- Laptops (1025px – 1440px: 1366) ----------------------------------- */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .stage-shell {
+    padding-top: calc(72px + env(safe-area-inset-top));
+    padding-bottom: calc(104px + env(safe-area-inset-bottom));
+  }
+
+  .bouquet-scene {
+    width: 370px;
+  }
+
+  .card-3d {
+    height: 470px;
+  }
+
+  .birthday-card-wrap.is-flipped .card-3d {
+    height: min(70svh, 630px);
+  }
+}
+
+/* --- Large displays (1441px+: 1920) ------------------------------------ */
+@media (min-width: 1441px) {
+  .stage-inner {
+    max-width: 1000px;
+  }
+
+  .bouquet-scene {
+    width: 410px;
+  }
+
+  .proposal-inner {
+    max-width: 880px;
+  }
+
+  .audio-dock {
+    right: calc(28px + env(safe-area-inset-right));
+    bottom: calc(24px + env(safe-area-inset-bottom));
+  }
+}
+
+/* --- Short landscape phones / tablets ----------------------------------- */
+@media (orientation: landscape) and (max-height: 560px) {
+  .stage-shell {
+    padding:
+      calc(54px + env(safe-area-inset-top))
+      20px
+      calc(80px + env(safe-area-inset-bottom))
+      20px;
+    align-items: flex-start;
+  }
+
+  .heart-lock {
+    width: 84px;
+  }
+
+  .bouquet-scene {
+    width: min(34vh, 240px);
+  }
+
+  .display-title,
+  .display-title--compact {
+    font-size: clamp(1.4rem, 3.6vh, 2.2rem);
+  }
+
+  .card-3d {
+    height: min(62svh, 340px);
+  }
+
+  .birthday-card-wrap.is-flipped .card-3d {
+    height: min(78svh, 440px);
+  }
+
+  .cake-svg {
+    width: 140px;
+  }
+
+  .rain-caption {
+    display: none;
+  }
+
+  .audio-dock {
+    bottom: calc(8px + env(safe-area-inset-bottom));
+  }
+}
+
+/* --- Coarse pointer (touch) comfort ------------------------------------- */
+@media (pointer: coarse) {
+  .btn,
+  .audio-chip,
+  .audio-icon-btn,
+  .password-field__toggle {
+    min-height: 44px;
+  }
+
+  .lightbox__close,
+  .lightbox__nav {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+/* --- Notched displays --------------------------------------------------- */
+@supports (padding: max(0px)) {
+  .stage-shell {
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+  }
+
+  .audio-dock {
+    right: max(16px, env(safe-area-inset-right));
+    bottom: max(16px, env(safe-area-inset-bottom));
+  }
+}
